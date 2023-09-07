@@ -1,0 +1,3 @@
+This addon predicts where major waypoints around a race are based on when your character made the largest changes in direction. These options can tweak how the algorithm predicts and accepts where waypoints are:
+
+Radius to Activate - this is how many yards away from a checkpoint you need to be during a new attempt at the race, for the addon to accept you have reached the checkpoint. A lower number will mean a more accurate timer, but can also mean a checkpoint gets missed if you fly a different path on your attempt.
